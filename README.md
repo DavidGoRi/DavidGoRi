@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/david-gomez-rivas-6026501b7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:david.gm.ri@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://ko-fi.com/KOFI_USER"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"></a>
+  <a href="https://ko-fi.com/davidgmri"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white"></a>
 </p>
 
 <p align="center"><a href="#-en-español">🇪🇸 Leer en español</a></p>
@@ -69,7 +69,7 @@ flowchart LR
 
 ## ☕ Support my work
 
-If my tools save you time at work, you can [**buy me a coffee on Ko-fi**](https://ko-fi.com/KOFI_USER).
+If my tools save you time at work, you can [**buy me a coffee on Ko-fi**](https://ko-fi.com/davidgmri).
 It is completely optional — the projects are and will stay free. A ⭐ on the repo also helps a lot!
 
 ---
@@ -85,4 +85,4 @@ bastionado de Windows ([HardenScope](https://github.com/DavidGoRi/HardenScope)).
 Todos tienen tests, CI, versión publicada, documentación en español y **demo en vivo**.
 
 📩 Contacto: [LinkedIn](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) · [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com)
-☕ Si te son útiles, puedes apoyarme en [Ko-fi](https://ko-fi.com/KOFI_USER) (totalmente opcional).
+☕ Si te son útiles, puedes apoyarme en [Ko-fi](https://ko-fi.com/davidgmri) (totalmente opcional).
