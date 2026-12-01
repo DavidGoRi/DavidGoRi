@@ -46,6 +46,7 @@ flowchart LR
 
 - [**temario-sti-sermas**](https://davidgori.github.io/temario-sti-sermas/) — study site for a public IT technician exam (Spanish).
 - [**gta6-wanted**](https://davidgori.github.io/gta6-wanted/) — interactive map and checklist for GTA VI (EN/ES).
+- [**SpapeWT**](https://davidgori.github.io/SpapeWT/) — War Thunder news as soon as they are published, every vehicle with filters, upcoming vehicles and lineups; updates itself every 15 min with GitHub Actions.
 - [**PokeTracker**](https://davidgori.github.io/PokeTracker/) and [**pokeguia**](https://davidgori.github.io/pokeguia/) — personal game trackers.
 
 </details>
