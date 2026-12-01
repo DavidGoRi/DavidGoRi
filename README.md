@@ -22,13 +22,15 @@ user lifecycle, ticketing and security auditing. Every project is **open source 
 has **automated tests and CI**, a **versioned release** and a **live demo** you can click
 right now — no install needed. All five work together as one toolkit.
 
-| Project | What it does | Stack | Live demo |
-|---|---|---|---|
-| 🖥️ [**PCScope**](https://github.com/DavidGoRi/PCScope) | Hardware/software inventory and health check of Windows PCs, with remote collection, change history and alerts | PowerShell · Pester · HTML | [Open demo ↗](https://davidgori.github.io/PCScope/) |
-| 🌐 [**NetScope**](https://github.com/DavidGoRi/NetScope) | Finds every device on the LAN, identifies it (mDNS, SSDP, NetBIOS, TLS) and flags risky open ports | Python (stdlib only) · asyncio | [Open demo ↗](https://davidgori.github.io/NetScope/) |
-| 👤 [**ADFlow**](https://github.com/DavidGoRi/ADFlow) | Automated joiners/leavers in Active Directory: OUs, groups, NTFS home folders, audit trail and one-command rollback | PowerShell · AD/RSAT · Pester | [Open demo ↗](https://davidgori.github.io/ADFlow/) |
-| 🎫 [**DeskScope**](https://github.com/DavidGoRi/DeskScope) | IT help desk with roles, ITIL-style SLAs, knowledge base, email intake, REST API and audit trail | Python · FastAPI · SQLite · Docker | [Open demo ↗](https://davidgori.github.io/DeskScope/) |
-| 🛡️ [**HardenScope**](https://github.com/DavidGoRi/HardenScope) | Read-only Windows hardening audit: 33 CIS-aligned checks, 0–100 score, fleet view and regressions | PowerShell · CIS Benchmarks | [Open demo ↗](https://davidgori.github.io/HardenScope/) |
+**Why I built them:** each one fixes a problem I kept running into while working in IT support.
+
+| Project | Problem it solves | What it does | Stack | Live demo |
+|---|---|---|---|---|
+| 🖥️ [**PCScope**](https://github.com/DavidGoRi/PCScope) | Knowing what each PC has without going desk by desk | Hardware/software inventory and health check of Windows PCs, with remote collection, change history and alerts | PowerShell · Pester · HTML | [Open demo ↗](https://davidgori.github.io/PCScope/) |
+| 🌐 [**NetScope**](https://github.com/DavidGoRi/NetScope) | Unknown devices on the network and nobody sure what they are | Finds every device on the LAN, identifies it (mDNS, SSDP, NetBIOS, TLS) and flags risky open ports | Python (stdlib only) · asyncio | [Open demo ↗](https://davidgori.github.io/NetScope/) |
+| 👤 [**ADFlow**](https://github.com/DavidGoRi/ADFlow) | Manual new-starter/leaver steps that get forgotten | Automated joiners/leavers in Active Directory: OUs, groups, NTFS home folders, audit trail and one-command rollback | PowerShell · AD/RSAT · Pester | [Open demo ↗](https://davidgori.github.io/ADFlow/) |
+| 🎫 [**DeskScope**](https://github.com/DavidGoRi/DeskScope) | Requests lost in email and the same issues solved again and again | IT help desk with roles, ITIL-style SLAs, knowledge base, email intake, REST API and audit trail | Python · FastAPI · SQLite · Docker | [Open demo ↗](https://davidgori.github.io/DeskScope/) |
+| 🛡️ [**HardenScope**](https://github.com/DavidGoRi/HardenScope) | Not knowing which PCs drifted from the security baseline | Read-only Windows hardening audit: 33 CIS-aligned checks, 0–100 score, fleet view and regressions | PowerShell · CIS Benchmarks | [Open demo ↗](https://davidgori.github.io/HardenScope/) |
 
 ```mermaid
 flowchart LR
@@ -83,6 +85,10 @@ altas y bajas en Active Directory ([ADFlow](https://github.com/DavidGoRi/ADFlow)
 helpdesk con SLA ([DeskScope](https://github.com/DavidGoRi/DeskScope)) y auditoría de
 bastionado de Windows ([HardenScope](https://github.com/DavidGoRi/HardenScope)).
 Todos tienen tests, CI, versión publicada, documentación en español y **demo en vivo**.
+Los hice para resolver los problemas que me encontraba a diario trabajando en soporte IT:
+saber qué tiene cada equipo sin ir mesa por mesa, identificar dispositivos desconocidos en la red,
+no olvidar pasos en las altas y bajas, no perder peticiones en el correo y detectar equipos
+que se salen de la configuración de seguridad.
 
 📩 Contacto: [LinkedIn](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) · [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com)
 ☕ Si te son útiles, puedes apoyarme en [Ko-fi](https://ko-fi.com/davidgmri) (totalmente opcional).
