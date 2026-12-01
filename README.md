@@ -74,6 +74,11 @@ flowchart LR
 If my tools save you time at work, you can [**buy me a coffee on Ko-fi**](https://ko-fi.com/davidgmri).
 It is completely optional — the projects are and will stay free. A ⭐ on the repo also helps a lot!
 
+## 🔧 Want something fixed or improved?
+
+Email me at [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com) and tell me **which repository** it is about
+and **the bug, change or improvement** you need.
+
 ---
 
 ## 🇪🇸 En español
@@ -91,4 +96,7 @@ no olvidar pasos en las altas y bajas, no perder peticiones en el correo y detec
 que se salen de la configuración de seguridad.
 
 📩 Contacto: [LinkedIn](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) · [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com)
+
+🔧 ¿Quieres que arregle o mejore algo? Escríbeme a [david.gm.ri@gmail.com](mailto:david.gm.ri@gmail.com) indicando **de qué repositorio** quieres hablar y **qué fallo, cambio o mejora** quieres que haga.
+
 ☕ Si te son útiles, puedes apoyarme en [Ko-fi](https://ko-fi.com/davidgmri) (totalmente opcional).
